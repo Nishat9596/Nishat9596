@@ -56,10 +56,6 @@ End-to-end QA for a product company's recruiting platform (job management, candi
 ### GitHub activity
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Nishat9596&theme=default&hide_border=true" alt="GitHub contribution streak" height="165">
-  <img src="https://github-readme-stats.vercel.app/api?username=Nishat9596&show_icons=true&count_private=true&hide_border=true" alt="GitHub stats" height="165">
-</p>
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Nishat9596&hide_border=true&area=true" alt="Contribution activity graph" width="100%">
 </p>
 
 ### What I test
