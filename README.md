@@ -39,6 +39,29 @@ End-to-end QA for a product company's recruiting platform (job management, candi
 | [load-testing-k6](https://github.com/Nishat9596/load-testing-k6) | k6 load and stress testing with pass/fail thresholds | p95 179 ms at 100 users, 0% errors |
 | [LLM-Evaluation](https://github.com/Nishat9596/LLM-Evaluation) | Scores chatbot answers for accuracy, hallucinations, safety and consistency; compares releases (Python, pytest) | Caught 5 regressions in a new release |
 
+### Currently working on
+- Running all four test suites **every day** in CI (GitHub Actions schedule), with each day's result logged in the repo's `TEST-HISTORY.md`
+- Adding more negative, boundary and auth test cases to [API-testing](https://github.com/Nishat9596/API-testing)
+- Expanding the golden set and safety checks in [LLM-Evaluation](https://github.com/Nishat9596/LLM-Evaluation)
+- Tuning load profiles and thresholds in [load-testing-k6](https://github.com/Nishat9596/load-testing-k6)
+
+### Daily test runs
+| Project | Latest run | History |
+|---|---|---|
+| API-testing | [![API Tests](https://github.com/Nishat9596/API-testing/actions/workflows/api-tests.yml/badge.svg)](https://github.com/Nishat9596/API-testing/actions/workflows/api-tests.yml) | [TEST-HISTORY.md](https://github.com/Nishat9596/API-testing/blob/main/TEST-HISTORY.md) |
+| ai-chatbot-testing | [![Playwright Tests](https://github.com/Nishat9596/ai-chatbot-testing/actions/workflows/playwright.yml/badge.svg)](https://github.com/Nishat9596/ai-chatbot-testing/actions/workflows/playwright.yml) | [TEST-HISTORY.md](https://github.com/Nishat9596/ai-chatbot-testing/blob/main/TEST-HISTORY.md) |
+| load-testing-k6 | [![Load Test](https://github.com/Nishat9596/load-testing-k6/actions/workflows/load-test.yml/badge.svg)](https://github.com/Nishat9596/load-testing-k6/actions/workflows/load-test.yml) | [TEST-HISTORY.md](https://github.com/Nishat9596/load-testing-k6/blob/main/TEST-HISTORY.md) |
+| LLM-Evaluation | [![LLM Evaluation](https://github.com/Nishat9596/LLM-Evaluation/actions/workflows/evaluate.yml/badge.svg)](https://github.com/Nishat9596/LLM-Evaluation/actions/workflows/evaluate.yml) | [TEST-HISTORY.md](https://github.com/Nishat9596/LLM-Evaluation/blob/main/TEST-HISTORY.md) |
+
+### GitHub activity
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Nishat9596&theme=default&hide_border=true" alt="GitHub contribution streak" height="165">
+  <img src="https://github-readme-stats.vercel.app/api?username=Nishat9596&show_icons=true&count_private=true&hide_border=true" alt="GitHub stats" height="165">
+</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Nishat9596&hide_border=true&area=true" alt="Contribution activity graph" width="100%">
+</p>
+
 ### What I test
 | Area | What I check |
 |---|---|
