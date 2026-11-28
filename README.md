@@ -5,14 +5,14 @@
 <h2 align="center">Hi, I'm Nishat Shareef</h2>
 <p align="center">
   <b>QA Engineer · Manual &amp; Automation · Playwright · API · AI testing</b><br>
-  Dubai, UAE · Open to QA roles · Immediate joiner
+  Open to QA roles · Immediate joiner
 </p>
 
 <p align="center">
   <a href="https://nishat9596.github.io"><img src="https://img.shields.io/badge/Portfolio-nishat9596.github.io-4f46e5" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/nishat-shareef-qa"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:nishatthahniyath@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_me-D14836?logo=gmail&logoColor=white" alt="Email"></a>
-  <img src="https://img.shields.io/badge/Open_to_work-QA_roles_UAE-2ea44f" alt="Open to QA roles in UAE">
+  <img src="https://img.shields.io/badge/Open_to_work-QA_roles-2ea44f" alt="Open to QA roles">
 </p>
 
 ### Highlights
@@ -86,4 +86,4 @@ End-to-end QA for a product company's recruiting platform (job management, candi
 English · Hindi
 
 ---
-<p align="center"><b>Looking for a QA engineer in the UAE?</b> I'm available to join immediately. See my <a href="https://nishat9596.github.io">portfolio</a> or <a href="mailto:nishatthahniyath@gmail.com">email me</a>.</p>
+<p align="center"><b>Looking for a QA engineer?</b> I'm available to join immediately. See my <a href="https://nishat9596.github.io">portfolio</a> or <a href="mailto:nishatthahniyath@gmail.com">email me</a>.</p>
